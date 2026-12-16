@@ -1,7 +1,7 @@
 # Fantino_Migliaccio_Alphabot
 
-Raccolta dei 5 esercizi AlphaBot descritti nel PDF del progetto
-(Emanuele Fantino, Antonio Migliaccio – 5ª BROB).
+Raccolta dei 5 esercizi AlphaBot 
+Emanuele Fantino, Antonio Migliaccio – 5ª BROB
 
 | Cartella | Esercizio | Funzionamento |
 |---|---|---|
